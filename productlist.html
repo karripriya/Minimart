@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniMart - Products</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to right, #2f3b3e, #66797c);
+      min-height:100vh;
+      color:white;
+    }
+
+    /* Navbar */
+    .navbar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 60px;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(12px);
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0px 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    .nav-links{
+      list-style:none;
+      display:flex;
+      gap:35px;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:white;
+      font-size:18px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#ffd700;
+    }
+
+    .nav-links .active{
+      border-bottom:2px solid white;
+      padding-bottom:6px;
+    }
+
+    /* Products Page */
+    .products-container{
+      width:90%;
+      max-width:1200px;
+      margin:45px auto;
+    }
+
+    .products-title{
+      text-align:center;
+      font-size:38px;
+      font-weight:800;
+      margin-bottom:35px;
+    }
+
+    /* Search Bar */
+    .search-box{
+      display:flex;
+      justify-content:center;
+      margin-bottom:35px;
+    }
+
+    .search-box input{
+      width:60%;
+      max-width:500px;
+      padding:14px 18px;
+      border:none;
+      outline:none;
+      border-radius:14px;
+      font-size:16px;
+      background: rgba(255,255,255,0.9);
+    }
+
+    /* Products Grid */
+    .products-grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:25px;
+    }
+
+    /* Product Card */
+    .product-card{
+      background: rgba(255,255,255,0.15);
+      border-radius:20px;
+      padding:25px;
+      text-align:center;
+      backdrop-filter: blur(12px);
+      box-shadow:0px 8px 18px rgba(0,0,0,0.35);
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform: translateY(-8px);
+    }
+
+    .product-card img{
+      width:110px;
+      height:110px;
+      margin-bottom:18px;
+      border-radius:15px;
+      background:white;
+      padding:10px;
+    }
+
+    .product-card h2{
+      font-size:22px;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+
+    .product-card p{
+      font-size:18px;
+      font-weight:700;
+      color:#00ff88;
+      margin-bottom:18px;
+    }
+
+    /* Button */
+    .add-btn{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:14px;
+      cursor:pointer;
+      font-size:16px;
+      font-weight:700;
+      background: linear-gradient(to right, #ffd700, #ff9800);
+      color:black;
+      transition:0.3s;
+      box-shadow:0px 6px 15px rgba(0,0,0,0.4);
+    }
+
+    .add-btn:hover{
+      transform: scale(1.05);
+      background: linear-gradient(to right, #ff9800, #ffd700);
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .navbar{
+        flex-direction:column;
+        gap:12px;
+      }
+
+      .search-box input{
+        width:90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">MiniMart</h2>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="productslist.html">Products</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="checkout.html">Checkout</a></li>
+    </ul>
+  </nav>
+
+  <!-- Products Section -->
+  <div class="products-container">
+    <h1 class="products-title">🛍️ Premium Products</h1>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="images/pouches.jpg" alt="pouches">
+        <h2>pouches</h2>
+        <p>₹50</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/casio.jpg" alt="casio">
+        <h2>casio</h2>
+        <p>₹1000</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/pens.jpg" alt="pens">
+        <h2>pens</h2>
+        <p>₹10</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/book.jpg" alt="book">
+        <h2>book</h2>
+        <p>₹50</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/bags.jpg" alt="bags">
+        <h2>bags</h2>
+        <p>₹250</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/pencil boxes.jpg" alt="pencil boxes">
+        <h2>pencil boxes</h2>
+        <p>₹50</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/scales.jpg" alt="scales">
+        <h2>scales</h2>
+        <p>₹20</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/erasers.jpg" alt="erasers">
+        <h2>erasers</h2>
+        <p>₹10</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

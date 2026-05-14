@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: white; /* white background */
+    }
+
+    /* Center container */
+    .signup-container {
+      width: 300px;
+      margin: 100px auto;
+      padding: 20px;
+      background: lightblue; /* light blue box */
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    /* Input fields */
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    /* Button */
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="signup-container">
+    <h2>Sign Up</h2>
+
+    <input type="text" placeholder="Full Name"><br>
+    <input type="email" placeholder="Email"><br>
+    <input type="password" placeholder="Password"><br>
+
+    <button>Sign Up</button>
+  </div>
+
+</body>
+</html>

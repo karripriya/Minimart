@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniMart - Cart</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #3f4c4f, #6d7f82);
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0, 0, 0, 0.3);
+      color: white;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: yellow;
+    }
+
+    .nav-links .active {
+      border-bottom: 2px solid white;
+      padding-bottom: 5px;
+    }
+
+    /* Cart Container */
+    .cart-container {
+      width: 80%;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 40px;
+      border-radius: 15px;
+    }
+
+    .cart-title {
+      text-align: center;
+      color: white;
+      font-size: 35px;
+      margin-bottom: 40px;
+    }
+
+    /* Cart Item */
+    .cart-item {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .item-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .cart-item img {
+      width: 70px;
+      height: 70px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .item-details h2 {
+      font-size: 22px;
+    }
+
+    .price {
+      font-size: 18px;
+      color: green;
+      font-weight: bold;
+    }
+
+    /* Remove Button */
+    .remove-btn {
+      background: red;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .remove-btn:hover {
+      background: darkred;
+    }
+
+    /* Total Section */
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 30px;
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    /* Checkout Button */
+    .checkout-btn {
+      background: black;
+      color: white;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">MiniMart</h2>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <a href="productlist.html">Products</a>
+      <li><a href="cart.html" class="active">Cart</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cart Container -->
+  <div class="cart-container">
+    <h1 class="cart-title">🛒 Your Cart</h1>
+
+    <!-- Cart Items -->
+    <div class="cart-item">
+      <div class="item-left">
+        <img src="images/book.jpg" alt="book">
+        <div class="item-details">
+          <h2>book</h2>
+          <p class="price">₹50</p>
+        </div>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+      <div class="item-left">
+        <img src="images/casio.jpg" alt="casio">
+        <div class="item-details">
+          <h2>casio</h2>
+          <p class="price">₹1000</p>
+        </div>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+    <div class="cart-item">
+      <div class="item-left">
+        <img src="images/pens.jpg" alt="pens">
+        <div class="item-details">
+          <h2>pens</h2>
+          <p class="price">₹10</p>
+        </div>
+      </div>
+      <button class="remove-btn">Remove</button>
+    </div>
+
+    <!-- Total Section -->
+    <div class="cart-total">
+      <p>Total: ₹1060</p>
+     <a href="checkout.html" class="checkout-btn">Checkout</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
